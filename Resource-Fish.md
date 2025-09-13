@@ -1,0 +1,2 @@
+Welcome to the BBL-Resource-Fish wiki!
+Resource Fish has a few things that you can change and or add to including fish types and caviar recipes which are both data pack driven and a simple reload in game can be used to see your new fish!
