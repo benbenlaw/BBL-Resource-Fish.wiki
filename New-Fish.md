@@ -24,10 +24,10 @@ patterns is a list of valid pattern currently there is small 1 to 6 and large 1 
     },
     {
       "item": {
-        "chance": 0.4"
         "count": 4,
         "id": "minecraft:andesite"
-      }
+      },
+       "chance": 0.4"
     }
   ],
   "main_color": "#FFD3D3D3",
