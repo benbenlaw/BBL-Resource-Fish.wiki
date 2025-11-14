@@ -9,6 +9,8 @@ models the size of the fish either "small" or "large"
 pattern_color is the sencondary color of the fish 
 patterns is a list of valid pattern currently there is small 1 to 6 and large 1 to 6 this is for variety 
 
+Bottom example shows fish loading using neoforge conditions
+
 ```js
 {
   "drop_interval": 300,
@@ -42,7 +44,7 @@ patterns is a list of valid pattern currently there is small 1 to 6 and large 1 
 }
 ```
 
-```
+```js
 {
   "neoforge:conditions": [
     {
