@@ -8,14 +8,14 @@ Breeding, pretty self explanatory, chance 1.0 means 100% of a sucessful breed, 0
 {
   "type": "resourcefish:fish_breeding",
   "breeding_ingredient": {
-    "count": 64,
-    "item": "minecraft:charcoal"
+    "count": 1,
+    "item": "resourcefish:basic_fish_food"
   },
-  "chance": 1.0,
-  "created_fish": "resourcefish:coal",
+  "chance": 0.15,
+  "created_fish": "resourcefish:andesite",
   "duration": 100,
   "parent_a": "resourcefish:stone",
-  "parent_b": "resourcefish:wood"
+  "parent_b": "resourcefish:gray"
 }
 ```
 
@@ -28,15 +28,15 @@ Infusing pretty self explanatory, chance 1.0 means 100% of a sucessful breed, 0.
   "duration": 100,
   "fish": "resourcefish:stone",
   "input_1": {
-    "count": 12,
+    "count": 64,
     "item": "minecraft:andesite"
   },
   "input_2": {
-    "count": 12,
+    "count": 64,
     "item": "minecraft:andesite"
   },
   "input_3": {
-    "count": 12,
+    "count": 64,
     "item": "minecraft:andesite"
   }
 }
